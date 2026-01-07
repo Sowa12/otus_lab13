@@ -3,8 +3,7 @@ name: 'computer vision'
 on:
   push:
     branches:
-      - master
-      - feature/github_actions
+      - main
 
 jobs:
   build:
